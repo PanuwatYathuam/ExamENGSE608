@@ -1,13 +1,26 @@
 # TravelCheck (แอปเช็กลิสต์การเดินทาง)
 
-[cite_start]**ชื่อโจทย์:** โจทย์ที่ 11: แอปเช็กลิสต์การเดินทาง [cite: 55, 96]
-[cite_start]**ชื่อผู้จัดทำ:** ภาณุวัฒน์ ยาท้วม [cite: 56]
-[cite_start]**รหัสนักศึกษา:** 67543210043-5 [cite: 56]
+**ชื่อโจทย์:** โจทย์ที่ 11: แอปเช็กลิสต์การเดินทาง
+
+**ชื่อผู้จัดทำ:** ภาณุวัฒน์ ยาท้วม
+
+**รหัสนักศึกษา:** 67543210043-5
 
 ## ภาพหน้าจอแอปพลิเคชัน (Screenshots)
-| หน้า Dashboard | หน้ารายการสิ่งของ | หน้าเพิ่มข้อมูล | แก้ไขข้อมูล | หน้ารายละเอียด | เลือกหมวดหมู่ | สถานะสิ่งของ | ค้นหาสิ่งของ |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/image.png" width="200"> | <img src="screenshots/image-1.png" width="200"> | <img src="screenshots/image-2.png" width="200"> | <img src="screenshots/image-3.png" width="200"> | <img src="screenshots/image-4.png" width="200"> | <img src="screenshots/image-5.png" width="200"> | <img src="screenshots/image-6.png" width="200"> | <img src="screenshots/image-7.png" width="200"> |
+<table>
+  <tr>
+    <td align="center"><b>หน้า Dashboard</b><br><br><img src="screenshots/image.png" width="200"></td>
+    <td align="center"><b>หน้ารายการสิ่งของ</b><br><br><img src="screenshots/image-1.png" width="200"></td>
+    <td align="center"><b>หน้าเพิ่มข้อมูล</b><br><br><img src="screenshots/image-2.png" width="200"></td>
+    <td align="center"><b>แก้ไขข้อมูล</b><br><br><img src="screenshots/image-3.png" width="200"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>หน้ารายละเอียด</b><br><br><img src="screenshots/image-4.png" width="200"></td>
+    <td align="center"><b>เลือกหมวดหมู่</b><br><br><img src="screenshots/image-5.png" width="200"></td>
+    <td align="center"><b>สถานะสิ่งของ</b><br><br><img src="screenshots/image-6.png" width="200"></td>
+    <td align="center"><b>ค้นหาสิ่งของ</b><br><br><img src="screenshots/image-7.png" width="200"></td>
+  </tr>
+</table>
 
 ## [cite_start]รายละเอียดฟังก์ชัน [cite: 57]
 [cite_start]แอปพลิเคชันสำหรับจัดการเช็กลิสต์สิ่งของก่อนการเดินทาง [cite: 97] [cite_start]โดยมีการใช้ `Provider` ในการจัดการ State [cite: 70] [cite_start]และบันทึกข้อมูลลงเครื่องด้วย `SQLite` [cite: 71] มีฟังก์ชันการทำงานดังนี้:
